@@ -1,7 +1,7 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>L Vishwavani – Portfolio</title>
+<title>L Vishwavani â€“ Portfolio</title>
 <meta name="description" content="L Vishwavani, aspiring data engineer in Hyderabad: projects, experience and contact.">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -81,7 +81,7 @@ article,.sk>div,.st div{backdrop-filter:blur(8px);box-shadow:0 0 30px #2563eb26}
 <p><b>B.Tech, Computer Science and Engineering (Data Science)</b><br>Malla Reddy Engineering College, 2021 to 2025, CGPA 7.93</p>
 <ul><li>Microsoft Azure Fundamentals (AZ-900)</li><li>AWS IoT, Infosys certified</li><li>Big Data Computing, Silver Badge</li></ul>
 <p class="m">Learning LangChain, OpenAI SDK, agents and RAG. English (fluent), German (A2).</p></section>
-<section id="contact"><h2>Let’s talk</h2><p><a href="mailto:vishwavani2355@gmail.com">vishwavani2355@gmail.com</a></p><button class="b" id="c">Copy email address</button></section>
+<section id="contact"><h2>Letâ€™s talk</h2><p><a href="mailto:vishwavani2355@gmail.com">vishwavani2355@gmail.com</a></p><button class="b" id="c">Copy email address</button></section>
 </main>
 <footer>L Vishwavani, Hyderabad</footer>
 <script>
@@ -89,9 +89,9 @@ const P=[
 {n:'InvoiceGuard',s:'Invoice risk detection, FinTech',d:'Finds duplicate and suspicious invoice patterns and scores risk so finance teams review the riskiest first.',t:'Python,SQL,Pandas,NumPy,Scikit-learn,PostgreSQL,Kafka,Airflow,Snowflake,Docker,Streamlit,Plotly',
 k:[['540','synthetic invoices'],['29','flagged'],['30','vendors']],h:'Flags by type (sample split)',r:[['Duplicates',12],['PO mismatch',8],['Bank change',4],['Unusual amount',5]],
 f:['RapidFuzz duplicate detection with invoice-number normalisation','PO mismatch, bank account change and Isolation Forest anomaly checks','PostgreSQL model; Snowflake layers orchestrated by Airflow'],o:'An earlier version flagged 29 of 540 synthetic invoices.'},
-{n:'HandoverWatch',s:'Delivery failure detection, logistics',d:'Spots where delivery status and handover events disagree in tracking data.',t:'Python,SQL,Pandas,NumPy,PostgreSQL,Streamlit,Plotly',
-k:[['1,200','parcels'],['46','mismatches'],['9','open alerts']],h:'Mismatches by stage',r:[['Out for delivery',21],['Handover',17],['Hub scan',8]],
-f:['Event-sequence analysis of shipment tracking','Flags for failed or incomplete deliveries','Alerts and operational reports']},
+{n:'HandoverWatch',s:'Delivery Truth Engine - Logistics Monitoring',d:'A logistics data engineering platform that processes delivery events, detects anomalies using Isolation Forest, and identifies suspicious deliveries.',t:'Python,SQL,Pandas,NumPy,Kafka,PostgreSQL,Scikit-learn,Airflow,dbt,FastAPI,React,TypeScript',
+k:[['1,000','deliveries'],['49','ML anomalies'],['11','high risk']],h:'Sample event breakdown',r:[['Out for delivery',21],['Handover',17],['Hub scan',8]],
+f:['Kafka-based delivery event ingestion and consumer processing','Kafka-to-PostgreSQL ingestion with safe database upserts','Isolation Forest anomaly detection for suspicious deliveries','Airflow workflow for delivery processing and reporting','dbt model for suspicious delivery records','FastAPI backend with React and TypeScript dashboard']},
 {n:'DrainWatch',s:'Drainage maintenance priority, smart city',d:'Combines drain locations, rainfall and maintenance records into a risk score.',t:'Python,SQL,Pandas,GeoPandas,PostgreSQL,PostGIS,Folium,Scikit-learn,Streamlit',
 k:[['120','drains'],['14','high risk'],['82','top score']],h:'Inspection priority (risk score)',r:[['Drain D-07',82],['Drain D-31',74],['Drain D-12',63],['Drain D-55',41]],
 f:['Risk scoring per location','Interactive map of locations and risk levels','Prioritised inspection list']}];
@@ -103,7 +103,7 @@ b.onclick=()=>{[...$('f').children].forEach(x=>x.setAttribute('aria-pressed',x==
 $('c').onclick=async e=>{try{await navigator.clipboard.writeText('vishwavani2355@gmail.com');e.target.textContent='Email copied'}catch(x){e.target.textContent='Select the address above to copy'}};
 </script><script>
 const D={InvoiceGuard:{k:[['Invoices',540],['Flagged',29],['Vendors',30]],l:[2,3,5,4,6,4,5],s:[['Duplicates',12],['PO mismatch',8],['Unusual amount',5],['Bank change',4]],h:['Invoice','Vendor','Amount','Status','Risk'],r:[['INV-1042','Vendor A',12450,'High risk',92],['INV-1043','Vendor B',3215,'Clear',12],['INV-1044','Vendor C',1842,'Review',61],['INV-1045','Vendor D',18975,'High risk',87],['INV-1046','Vendor E',673,'Clear',8]]},
-HandoverWatch:{k:[['Parcels',1200],['Mismatches',46],['Open alerts',9]],l:[9,7,8,6,7,5,4],s:[['Out for delivery',21],['Handover',17],['Hub scan',8]],h:['Parcel','Hub','Events','Status','Risk'],r:[['PKG-201','North',5,'High risk',90],['PKG-202','East',7,'Clear',10],['PKG-203','West',4,'Review',58],['PKG-204','South',6,'Clear',15]]},
+HandoverWatch:{k:[['Deliveries',1000],['ML anomalies',49],['High risk',11]],l:[9,7,8,6,7,5,4],s:[['Out for delivery',21],['Handover',17],['Hub scan',8]],h:['Parcel','Hub','Events','Status','Risk'],r:[['PKG-201','North',5,'High risk',90],['PKG-202','East',7,'Clear',10],['PKG-203','West',4,'Review',58],['PKG-204','South',6,'Clear',15]]},
 DrainWatch:{k:[['Drains',120],['High risk',14],['Top score',82]],l:[30,42,55,71,64,48,39],s:[['High',14],['Medium',37],['Low',69]],h:['Drain','Zone','Rain (mm)','Status','Risk'],r:[['D-07','Zone 1',64,'High risk',82],['D-31','Zone 3',58,'High risk',74],['D-12','Zone 2',41,'Review',63],['D-55','Zone 4',22,'Clear',41]]}};
 const C=['#3b82f6','#8b5cf6','#10b981','#f59e0b'],G=i=>document.getElementById(i);let n='InvoiceGuard',o=4,d=-1;
 const rows=()=>D[n].r.filter(r=>r.join(' ').toLowerCase().includes(G('q').value.toLowerCase())&&(!G('st').value||r[3]==G('st').value)).sort((a,b)=>(a[o]>b[o]?1:a[o]<b[o]?-1:0)*d);
@@ -111,7 +111,7 @@ function table(){G('tr').innerHTML=rows().map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>
 function draw(){const p=D[n],m=Math.max(...p.l),t=p.s.reduce((a,x)=>a+x[1],0);let a=0;
 G('kp').innerHTML=p.k.map(k=>'<div class="c">'+k[0]+'<b class="n">'+k[1].toLocaleString()+'</b></div>').join('');
 G('ch').innerHTML='<div class="c">Weekly trend<svg viewBox="0 0 300 130" width="100%" role="img" aria-label="Trend: '+p.l.join(', ')+'"><polyline fill="none" stroke="#3b82f6" stroke-width="3" points="'+p.l.map((v,i)=>(10+i*46)+','+(120-v/m*105)).join(' ')+'"/>'+p.l.map((v,i)=>'<circle cx="'+(10+i*46)+'" cy="'+(120-v/m*105)+'" r="4" fill="#93c5fd"><title>Week '+(i+1)+': '+v+'</title></circle>').join('')+'</svg></div><div class="c">Breakdown<div class="ring" style="background:conic-gradient('+p.s.map((x,i)=>C[i]+' '+a/t*100+'% '+(a+=x[1])/t*100+'%').join()+')"><span>'+t+'</span></div></div><div class="c">Categories'+p.s.map((x,i)=>'<div class="r"><span>'+x[0]+'</span><div><i style="width:'+x[1]/t*100+'%;background:'+C[i]+'"></i></div><span>'+x[1]+'</span></div>').join('')+'</div>';
-G('th').innerHTML='<tr>'+p.h.map((h,i)=>'<th tabindex="0" data-i="'+i+'">'+h+' ↕</th>').join('')+'</tr>';table()}
+G('th').innerHTML='<tr>'+p.h.map((h,i)=>'<th tabindex="0" data-i="'+i+'">'+h+' â†•</th>').join('')+'</tr>';table()}
 Object.keys(D).forEach((k,i)=>{const b=document.createElement('button');b.textContent=k;b.setAttribute('aria-pressed',!i);b.onclick=()=>{n=k;[...G('tabs').children].forEach(x=>x.setAttribute('aria-pressed',x==b));draw()};G('tabs').append(b,' ')});
 G('q').oninput=G('st').onchange=table;
 G('th').onclick=G('th').onkeydown=e=>{if(e.type=='keydown'&&e.key!='Enter')return;const i=e.target.dataset.i;if(i!=null){d=o==i?-d:1;o=+i;table()}};
@@ -119,3 +119,5 @@ G('ex').onclick=()=>{const a=document.createElement('a');a.href='data:text/csv;c
 const tg=document.createElement('button');tg.className='b';tg.textContent='Light / dark';tg.onclick=()=>{const e=document.documentElement,k=e.dataset.theme?e.dataset.theme=='dark':matchMedia('(prefers-color-scheme: dark)').matches;e.dataset.theme=k?'light':'dark'};
 draw();
 </script></body></html>
+
+
