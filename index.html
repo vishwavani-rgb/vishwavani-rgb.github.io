@@ -1,123 +1,984 @@
-﻿<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>L Vishwavani â€“ Portfolio</title>
-<meta name="description" content="L Vishwavani, aspiring data engineer in Hyderabad: projects, experience and contact.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f5f7fb;--card:#fff;--ink:#152238;--mute:#56627a;--line:#d9e0ec;--blue:#1d4ed8;--on:#fff;--warn:#b45309;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f172a;--card:#17223a;--ink:#e8edf7;--mute:#a3aec4;--line:#2c3a58;--blue:#7ea6ff;--on:#0f172a;--warn:#fbbf24;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0f172a;--card:#17223a;--ink:#e8edf7;--mute:#a3aec4;--line:#2c3a58;--blue:#7ea6ff;--on:#0f172a;--warn:#fbbf24;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Public Sans',system-ui,sans-serif}
-main{max-width:1100px;margin:auto;padding:0 20px}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--card);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:12px max(20px,calc((100% - 1060px)/2))}
-nav a{color:var(--ink);text-decoration:none;font-weight:600;margin-right:18px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:12}
-section{scroll-margin-top:64px}#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:20px;align-items:start;margin-top:12px}
-footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;color:var(--mute)}
-h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15;margin:0 0 8px}
-h1{font-size:clamp(2.6rem,9vw,4.6rem)}h2{font-size:1.8rem;margin-bottom:18px}
-section{padding:40px 0;border-top:1px solid var(--line)}header{padding:96px 0 80px;text-align:center}header p{margin:0 auto 24px;font-size:1.15rem}
-p{margin:0 0 12px;max-width:68ch}.m{color:var(--mute)}a{color:var(--blue)}
-.b{display:inline-block;font:600 .95rem 'Public Sans',sans-serif;padding:9px 16px;margin:0 8px 8px 0;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);text-decoration:none;cursor:pointer}
-.b.p,.b[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--on)}
-article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
-article.off{display:none}.tags{font-size:.88rem;color:var(--mute)}
-.dash{border:1px solid var(--line);border-radius:8px;padding:14px;margin:14px 0;background:var(--bg)}
-.k{display:flex;flex-wrap:wrap;gap:24px;margin-bottom:10px}.k b{display:block;font-size:1.4rem}.k span,.cap{font-size:.8rem;color:var(--mute)}
-.r{display:grid;grid-template-columns:110px 1fr 34px;gap:8px;align-items:center;font-size:.85rem;margin:6px 0}
-.r i{display:block;height:12px;border-radius:3px;background:var(--blue)}.r.h i{background:var(--warn)}
-summary{cursor:pointer;color:var(--blue);font-weight:600}
-@media print{.b,.cap+button{display:none}article{break-inside:avoid}}
 
-header{position:relative;background:linear-gradient(135deg,#101b4d,#1d4ed8 55%,#0e7490);color:#fff;border-radius:0 0 28px 28px;margin:0 calc(50% - 50vw);padding:96px 20px 72px}
-header .m{color:#dbe6ff}header .b{background:transparent;color:#fff;border-color:#ffffff66}header .b.p{background:#fff;color:#101b4d;border-color:#fff}
-.st{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:28px}.st div{background:#ffffff1a;border:1px solid #ffffff33;border-radius:12px;padding:12px 22px}.st b{display:block;font-size:1.7rem}
-body{overflow-x:hidden}
-article{border-top:5px solid var(--a);box-shadow:0 10px 28px #0f172a1a;transition:transform .2s}article:hover{transform:translateY(-4px)}
-article:nth-child(1){--a:#2563eb}article:nth-child(2){--a:#0d9488}article:nth-child(3){--a:#7c3aed}
-.r i{background:var(--a)}.k b{color:var(--a)}
-.pie{width:110px;height:110px;border-radius:50%;margin:12px auto;background:conic-gradient(var(--a) var(--v),var(--line) 0);display:grid;place-items:center}.pie span{width:80px;height:80px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-weight:600}
-section h2{border-left:6px solid var(--blue);padding-left:12px}
-@media(prefers-reduced-motion:reduce){article{transition:none}article:hover{transform:none}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="L Vishwavani - Data Engineering Portfolio">
+  <title>L Vishwavani | Data Engineering Portfolio</title>
 
-#demo .w{background:#0a1128;color:#e6ecff;border-radius:16px;padding:18px}
-#demo button,#demo input,#demo select{font:inherit;font-size:.9rem;background:#111c3d;color:#e6ecff;border:1px solid #2a3a6b;border-radius:8px;padding:7px 12px}
-#demo button{cursor:pointer}#demo button[aria-pressed=true]{background:#2563eb}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:12px 0}
-.c{background:#111c3d;border:1px solid #22305c;border-radius:10px;padding:14px;min-width:0}.c b.n{display:block;font-size:1.7rem}
-.ring{width:130px;height:130px;border-radius:50%;margin:8px auto;display:grid;place-items:center}.ring span{width:96px;height:96px;border-radius:50%;background:#111c3d;display:grid;place-items:center}
-.tb{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.88rem}td,th{text-align:left;padding:8px;border-bottom:1px solid #22305c;white-space:nowrap}th{cursor:pointer}
-.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.sk>div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}.sk h3{font-size:1.05rem}.sk span{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:3px 10px;margin:4px 6px 0 0;font-size:.9rem}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-:root,:root[data-theme],:root:not([data-theme=light]){--bg:#060b1f;--card:#111a3acc;--ink:#eef2ff;--mute:#b4c0e0;--line:#7c9cff40;--blue:#60a5fa;--on:#060b1f;color-scheme:dark}
-body{background:var(--bg)}body::after{content:"";position:fixed;inset:0;z-index:-1;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDEwMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWlkIHNsaWNlIj48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiPjxzdG9wIHN0b3AtY29sb3I9IiMyNTYzZWIiIHN0b3Atb3BhY2l0eT0iLjYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyNTYzZWIiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJiIj48c3RvcCBzdG9wLWNvbG9yPSIjN2MzYWVkIiBzdG9wLW9wYWNpdHk9Ii41NSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdjM2FlZCIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjE2MDAiIGhlaWdodD0iMTAwMCIgZmlsbD0iIzA2MGIxZiIvPjxjaXJjbGUgY3g9IjI1MCIgY3k9IjE4MCIgcj0iNTYwIiBmaWxsPSJ1cmwoI2EpIi8+PGNpcmNsZSBjeD0iMTM1MCIgY3k9Ijc4MCIgcj0iNjIwIiBmaWxsPSJ1cmwoI2IpIi8+PGcgc3Ryb2tlPSIjNjBhNWZhIiBzdHJva2Utb3BhY2l0eT0iLjIyIj48cGF0aCBkPSJNMzA4IDQwNEwyNzIgMjk2Ii8+PHBhdGggZD0iTTMwOCA0MDRMMzg0IDM4MSIvPjxwYXRoIGQ9Ik0zMDggNDA0TDI0MSA1MjQiLz48cGF0aCBkPSJNMTMzMyA0OUwxMzk2IDE4NSIvPjxwYXRoIGQ9Ik0xMzMzIDQ5TDE0NTggNjQiLz48cGF0aCBkPSJNMTMzMyA0OUwxMTU1IDYxIi8+PHBhdGggZD0iTTEzMzMgNDlMMTI2NyAyMTAiLz48cGF0aCBkPSJNMTMzMyA0OUwxMjQ3IDc0Ii8+PHBhdGggZD0iTTEzMzMgNDlMMTM2OCA3OSIvPjxwYXRoIGQ9Ik0xNDggODQwTDExOCA5MzEiLz48cGF0aCBkPSJNMTQ4IDg0MEwxMDEgOTk5Ii8+PHBhdGggZD0iTTE0OCA4NDBMODAgOTg1Ii8+PHBhdGggZD0iTTE0OCA4NDBMMTkxIDk2NyIvPjxwYXRoIGQ9Ik0xMDk3IDk2TDEwMzkgMjE5Ii8+PHBhdGggZD0iTTEwOTcgOTZMMTE1OCAxMjYiLz48cGF0aCBkPSJNMTA5NyA5NkwxMTA3IDEyMCIvPjxwYXRoIGQ9Ik0xMDk3IDk2TDExNTUgNjEiLz48cGF0aCBkPSJNMTA5NyA5NkwxMjQ3IDc0Ii8+PHBhdGggZD0iTTEwOTcgOTZMOTM0IDcwIi8+PHBhdGggZD0iTTc0OCA1OTZMNjE0IDUzNyIvPjxwYXRoIGQ9Ik03NDggNTk2TDcwMyA3NDYiLz48cGF0aCBkPSJNNzQ4IDU5Nkw2MzQgNjYyIi8+PHBhdGggZD0iTTExOCA5MzFMMTAxIDk5OSIvPjxwYXRoIGQ9Ik0xMTggOTMxTDgwIDk4NSIvPjxwYXRoIGQ9Ik0xMTggOTMxTDE5MSA5NjciLz48cGF0aCBkPSJNMTAzOSAyMTlMMTE1OCAxMjYiLz48cGF0aCBkPSJNMTAzOSAyMTlMMTEwNyAxMjAiLz48cGF0aCBkPSJNMTAzOSAyMTlMMTE2OSAzMTUiLz48cGF0aCBkPSJNMTAzOSAyMTlMOTI4IDM3MCIvPjxwYXRoIGQ9Ik0xMDM5IDIxOUw5MTkgMjk0Ii8+PHBhdGggZD0iTTEwMzkgMjE5TDg1NiAxNjgiLz48cGF0aCBkPSJNMTAzOSAyMTlMOTM0IDcwIi8+PHBhdGggZD0iTTEwMzkgMjE5TDkxMiAyOTEiLz48cGF0aCBkPSJNNzYgODhMMTQzIDI0NiIvPjxwYXRoIGQ9Ik03NiA4OEwxMzMgNjIiLz48cGF0aCBkPSJNODg4IDQyOEw5NTMgNTk5Ii8+PHBhdGggZD0iTTg4OCA0MjhMOTI4IDM3MCIvPjxwYXRoIGQ9Ik04ODggNDI4TDkxOSAyOTQiLz48cGF0aCBkPSJNODg4IDQyOEwxMDAxIDQzMSIvPjxwYXRoIGQ9Ik04ODggNDI4TDkxMiAyOTEiLz48cGF0aCBkPSJNMTQzIDI0NkwyNzIgMjk2Ii8+PHBhdGggZD0iTTE0MyAyNDZMMTMzIDYyIi8+PHBhdGggZD0iTTE4NSA1NjRMMTI2IDU5MCIvPjxwYXRoIGQ9Ik0xODUgNTY0TDIxMSA1OTUiLz48cGF0aCBkPSJNMTg1IDU2NEwxOTkgNTYwIi8+PHBhdGggZD0iTTE4NSA1NjRMMTY3IDU4OCIvPjxwYXRoIGQ9Ik0xODUgNTY0TDI0MSA1MjQiLz48cGF0aCBkPSJNODY5IDYwTDg1OCAxNDciLz48cGF0aCBkPSJNODY5IDYwTDg1NiAxNjgiLz48cGF0aCBkPSJNODY5IDYwTDkzNCA3MCIvPjxwYXRoIGQ9Ik0xMTU4IDEyNkwxMTA3IDEyMCIvPjxwYXRoIGQ9Ik0xMTU4IDEyNkwxMTY5IDMxNSIvPjxwYXRoIGQ9Ik0xMTU4IDEyNkwxMTU1IDYxIi8+PHBhdGggZD0iTTExNTggMTI2TDEyNjcgMjEwIi8+PHBhdGggZD0iTTExNTggMTI2TDEyNDcgNzQiLz48cGF0aCBkPSJNNDU3IDY0NUwzNjggNzE1Ii8+PHBhdGggZD0iTTQ1NyA2NDVMNTUyIDQ4NSIvPjxwYXRoIGQ9Ik00NTcgNjQ1TDYzNCA2NjIiLz48cGF0aCBkPSJNMTI4NCA1OTZMMTE2OSA2NTQiLz48cGF0aCBkPSJNMTI4NCA1OTZMMTIxNyA1MDgiLz48cGF0aCBkPSJNMTI4NCA1OTZMMTQyNyA2ODAiLz48cGF0aCBkPSJNMTI4NCA1OTZMMTE4MyA2OTciLz48cGF0aCBkPSJNMTI2IDU5MEwyMTEgNTk1Ii8+PHBhdGggZD0iTTEyNiA1OTBMMTk5IDU2MCIvPjxwYXRoIGQ9Ik0xMjYgNTkwTDE2NyA1ODgiLz48cGF0aCBkPSJNMTI2IDU5MEwyNDEgNTI0Ii8+PHBhdGggZD0iTTExOTkgNDA2TDExNjkgMzE1Ii8+PHBhdGggZD0iTTExOTkgNDA2TDEwODggNDM3Ii8+PHBhdGggZD0iTTExOTkgNDA2TDEyMTcgNTA4Ii8+PHBhdGggZD0iTTEwMSA5OTlMODAgOTg1Ii8+PHBhdGggZD0iTTEwMSA5OTlMMTkxIDk2NyIvPjxwYXRoIGQ9Ik0xMTQwIDg3OUwxMTQ3IDgzNSIvPjxwYXRoIGQ9Ik0xMTQwIDg3OUwxMDEzIDg5NiIvPjxwYXRoIGQ9Ik0xMTQwIDg3OUwxMTczIDgwOCIvPjxwYXRoIGQ9Ik0xMTQwIDg3OUwxMTg3IDgxNiIvPjxwYXRoIGQ9Ik0xMTQwIDg3OUwxMTgzIDY5NyIvPjxwYXRoIGQ9Ik0yNzIgMjk2TDM4NCAzODEiLz48cGF0aCBkPSJNODU4IDE0N0w5MTkgMjk0Ii8+PHBhdGggZD0iTTg1OCAxNDdMODU2IDE2OCIvPjxwYXRoIGQ9Ik04NTggMTQ3TDkzNCA3MCIvPjxwYXRoIGQ9Ik04NTggMTQ3TDkxMiAyOTEiLz48cGF0aCBkPSJNMTEwNyAxMjBMMTE1NSA2MSIvPjxwYXRoIGQ9Ik0xMTA3IDEyMEwxMjY3IDIxMCIvPjxwYXRoIGQ9Ik0xMTA3IDEyMEwxMjQ3IDc0Ii8+PHBhdGggZD0iTTExMDcgMTIwTDkzNCA3MCIvPjxwYXRoIGQ9Ik0xMTY5IDMxNUwxMjY3IDIxMCIvPjxwYXRoIGQ9Ik0xMTY5IDMxNUwxMDg4IDQzNyIvPjxwYXRoIGQ9Ik0xMTQ3IDgzNUwxMTY5IDY1NCIvPjxwYXRoIGQ9Ik0xMTQ3IDgzNUwxMDEzIDg5NiIvPjxwYXRoIGQ9Ik0xMTQ3IDgzNUwxMTczIDgwOCIvPjxwYXRoIGQ9Ik0xMTQ3IDgzNUwxMTg3IDgxNiIvPjxwYXRoIGQ9Ik0xMTQ3IDgzNUwxMTgzIDY5NyIvPjxwYXRoIGQ9Ik0xMzk2IDE4NUwxNDU4IDY0Ii8+PHBhdGggZD0iTTEzOTYgMTg1TDEyNjcgMjEwIi8+PHBhdGggZD0iTTEzOTYgMTg1TDEyNDcgNzQiLz48cGF0aCBkPSJNMTM5NiAxODVMMTM2OCA3OSIvPjxwYXRoIGQ9Ik0xMzk2IDE4NUwxNDIzIDM1OCIvPjxwYXRoIGQ9Ik0yMTEgNTk1TDE5OSA1NjAiLz48cGF0aCBkPSJNMjExIDU5NUwxNjcgNTg4Ii8+PHBhdGggZD0iTTIxMSA1OTVMMjQxIDUyNCIvPjxwYXRoIGQ9Ik0xMTY5IDY1NEwxMDE2IDY5NiIvPjxwYXRoIGQ9Ik0xMTY5IDY1NEwxMTczIDgwOCIvPjxwYXRoIGQ9Ik0xMTY5IDY1NEwxMjE3IDUwOCIvPjxwYXRoIGQ9Ik0xMTY5IDY1NEwxMTg3IDgxNiIvPjxwYXRoIGQ9Ik0xMTY5IDY1NEwxMTgzIDY5NyIvPjxwYXRoIGQ9Ik0xOTkgNTYwTDE2NyA1ODgiLz48cGF0aCBkPSJNMTk5IDU2MEwyNDEgNTI0Ii8+PHBhdGggZD0iTTE0NTggNjRMMTM2OCA3OSIvPjxwYXRoIGQ9Ik0xMTU1IDYxTDEyNjcgMjEwIi8+PHBhdGggZD0iTTExNTUgNjFMMTI0NyA3NCIvPjxwYXRoIGQ9Ik0xMjY3IDIxMEwxMjQ3IDc0Ii8+PHBhdGggZD0iTTEyNjcgMjEwTDEzNjggNzkiLz48cGF0aCBkPSJNMTAxNiA2OTZMOTUzIDU5OSIvPjxwYXRoIGQ9Ik0xMDE2IDY5NkwxMTgzIDY5NyIvPjxwYXRoIGQ9Ik0xMDg4IDQzN0w5MjggMzcwIi8+PHBhdGggZD0iTTEwODggNDM3TDEwMDEgNDMxIi8+PHBhdGggZD0iTTEwODggNDM3TDEyMTcgNTA4Ii8+PHBhdGggZD0iTTE1OTEgMzIxTDE1OTcgMjQ5Ii8+PHBhdGggZD0iTTE1OTEgMzIxTDE1NTAgMzUwIi8+PHBhdGggZD0iTTE1OTEgMzIxTDE0MjMgMzU4Ii8+PHBhdGggZD0iTTk1MyA1OTlMMTAwMSA0MzEiLz48cGF0aCBkPSJNOTI4IDM3MEw5MTkgMjk0Ii8+PHBhdGggZD0iTTkyOCAzNzBMMTAwMSA0MzEiLz48cGF0aCBkPSJNOTI4IDM3MEw5MTIgMjkxIi8+PHBhdGggZD0iTTYxMyAyNTRMNjQyIDM0OCIvPjxwYXRoIGQ9Ik0xNTk3IDI0OUwxNTUwIDM1MCIvPjxwYXRoIGQ9Ik0xNjcgNTg4TDI0MSA1MjQiLz48cGF0aCBkPSJNNjE0IDUzN0w1NTIgNDg1Ii8+PHBhdGggZD0iTTYxNCA1MzdMNjM0IDY2MiIvPjxwYXRoIGQ9Ik0xMDEzIDg5NkwxMTczIDgwOCIvPjxwYXRoIGQ9Ik03MDMgNzQ2TDYzNCA2NjIiLz48cGF0aCBkPSJNOTE5IDI5NEw4NTYgMTY4Ii8+PHBhdGggZD0iTTkxOSAyOTRMMTAwMSA0MzEiLz48cGF0aCBkPSJNOTE5IDI5NEw5MTIgMjkxIi8+PHBhdGggZD0iTTEyNDcgNzRMMTM2OCA3OSIvPjxwYXRoIGQ9Ik04NTYgMTY4TDkzNCA3MCIvPjxwYXRoIGQ9Ik04NTYgMTY4TDkxMiAyOTEiLz48cGF0aCBkPSJNMTU1MCAzNTBMMTQyMyAzNTgiLz48cGF0aCBkPSJNMzExIDk1NUwxOTEgOTY3Ii8+PHBhdGggZD0iTTEwMDEgNDMxTDkxMiAyOTEiLz48cGF0aCBkPSJNODAgOTg1TDE5MSA5NjciLz48cGF0aCBkPSJNMTU2NSA1NzFMMTQyNyA2ODAiLz48cGF0aCBkPSJNMTU2NSA1NzFMMTQ5NyA3MTgiLz48cGF0aCBkPSJNMTE3MyA4MDhMMTE4NyA4MTYiLz48cGF0aCBkPSJNMTE3MyA4MDhMMTE4MyA2OTciLz48cGF0aCBkPSJNNjQyIDM0OEw1NTIgNDg1Ii8+PHBhdGggZD0iTTExODcgODE2TDExODMgNjk3Ii8+PHBhdGggZD0iTTE0MjcgNjgwTDE0OTcgNzE4Ii8+PC9nPjxnIGZpbGw9IiM5M2M1ZmQiIGZpbGwtb3BhY2l0eT0iLjYiPjxjaXJjbGUgY3g9IjY2MyIgY3k9Ijk3MCIgcj0iNCIvPjxjaXJjbGUgY3g9IjMwOCIgY3k9IjQwNCIgcj0iMyIvPjxjaXJjbGUgY3g9IjEzMzMiIGN5PSI0OSIgcj0iNCIvPjxjaXJjbGUgY3g9IjE0OCIgY3k9Ijg0MCIgcj0iMyIvPjxjaXJjbGUgY3g9IjEwOTciIGN5PSI5NiIgcj0iMiIvPjxjaXJjbGUgY3g9Ijc0OCIgY3k9IjU5NiIgcj0iMyIvPjxjaXJjbGUgY3g9IjExOCIgY3k9IjkzMSIgcj0iMyIvPjxjaXJjbGUgY3g9IjEwMzkiIGN5PSIyMTkiIHI9IjIiLz48Y2lyY2xlIGN4PSI3NiIgY3k9Ijg4IiByPSI0Ii8+PGNpcmNsZSBjeD0iODg4IiBjeT0iNDI4IiByPSIyIi8+PGNpcmNsZSBjeD0iMTQzIiBjeT0iMjQ2IiByPSIzIi8+PGNpcmNsZSBjeD0iMTg1IiBjeT0iNTY0IiByPSIyIi8+PGNpcmNsZSBjeD0iODY5IiBjeT0iNjAiIHI9IjIiLz48Y2lyY2xlIGN4PSIxMTU4IiBjeT0iMTI2IiByPSIzIi8+PGNpcmNsZSBjeD0iNDU3IiBjeT0iNjQ1IiByPSIyIi8+PGNpcmNsZSBjeD0iMTI4NCIgY3k9IjU5NiIgcj0iNCIvPjxjaXJjbGUgY3g9IjEyNiIgY3k9IjU5MCIgcj0iMiIvPjxjaXJjbGUgY3g9IjExOTkiIGN5PSI0MDYiIHI9IjMiLz48Y2lyY2xlIGN4PSIxMDEiIGN5PSI5OTkiIHI9IjMiLz48Y2lyY2xlIGN4PSI0NTIiIGN5PSI0NyIgcj0iMyIvPjxjaXJjbGUgY3g9IjExNDAiIGN5PSI4NzkiIHI9IjIiLz48Y2lyY2xlIGN4PSIyNzIiIGN5PSIyOTYiIHI9IjIiLz48Y2lyY2xlIGN4PSI4NTgiIGN5PSIxNDciIHI9IjMiLz48Y2lyY2xlIGN4PSIxMTA3IiBjeT0iMTIwIiByPSIzIi8+PGNpcmNsZSBjeD0iMTE2OSIgY3k9IjMxNSIgcj0iNCIvPjxjaXJjbGUgY3g9IjExNDciIGN5PSI4MzUiIHI9IjMiLz48Y2lyY2xlIGN4PSIxMzk2IiBjeT0iMTg1IiByPSIyIi8+PGNpcmNsZSBjeD0iMjExIiBjeT0iNTk1IiByPSIzIi8+PGNpcmNsZSBjeD0iMTE2OSIgY3k9IjY1NCIgcj0iNCIvPjxjaXJjbGUgY3g9IjM4NCIgY3k9IjM4MSIgcj0iMyIvPjxjaXJjbGUgY3g9IjE5OSIgY3k9IjU2MCIgcj0iNCIvPjxjaXJjbGUgY3g9IjE0NTgiIGN5PSI2NCIgcj0iMyIvPjxjaXJjbGUgY3g9IjExNTUiIGN5PSI2MSIgcj0iMyIvPjxjaXJjbGUgY3g9IjEyNjciIGN5PSIyMTAiIHI9IjQiLz48Y2lyY2xlIGN4PSIxMDE2IiBjeT0iNjk2IiByPSIzIi8+PGNpcmNsZSBjeD0iMTA4OCIgY3k9IjQzNyIgcj0iMiIvPjxjaXJjbGUgY3g9IjE1OTEiIGN5PSIzMjEiIHI9IjIiLz48Y2lyY2xlIGN4PSI5NTMiIGN5PSI1OTkiIHI9IjIiLz48Y2lyY2xlIGN4PSI5MjgiIGN5PSIzNzAiIHI9IjIiLz48Y2lyY2xlIGN4PSI2MTMiIGN5PSIyNTQiIHI9IjIiLz48Y2lyY2xlIGN4PSIzNjgiIGN5PSI3MTUiIHI9IjIiLz48Y2lyY2xlIGN4PSIxNTk3IiBjeT0iMjQ5IiByPSI0Ii8+PGNpcmNsZSBjeD0iMTY3IiBjeT0iNTg4IiByPSIyIi8+PGNpcmNsZSBjeD0iNjE0IiBjeT0iNTM3IiByPSIyIi8+PGNpcmNsZSBjeD0iMTAxMyIgY3k9Ijg5NiIgcj0iMyIvPjxjaXJjbGUgY3g9IjcwMyIgY3k9Ijc0NiIgcj0iNCIvPjxjaXJjbGUgY3g9IjkxOSIgY3k9IjI5NCIgcj0iMiIvPjxjaXJjbGUgY3g9IjEyNDciIGN5PSI3NCIgcj0iMyIvPjxjaXJjbGUgY3g9IjI0MSIgY3k9IjUyNCIgcj0iMyIvPjxjaXJjbGUgY3g9Ijg1NiIgY3k9IjE2OCIgcj0iMiIvPjxjaXJjbGUgY3g9IjE1NTAiIGN5PSIzNTAiIHI9IjIiLz48Y2lyY2xlIGN4PSIzMTEiIGN5PSI5NTUiIHI9IjMiLz48Y2lyY2xlIGN4PSIxMDAxIiBjeT0iNDMxIiByPSI0Ii8+PGNpcmNsZSBjeD0iODAiIGN5PSI5ODUiIHI9IjMiLz48Y2lyY2xlIGN4PSIxMzY4IiBjeT0iNzkiIHI9IjQiLz48Y2lyY2xlIGN4PSIxNTY1IiBjeT0iNTcxIiByPSI0Ii8+PGNpcmNsZSBjeD0iMTE3MyIgY3k9IjgwOCIgcj0iMyIvPjxjaXJjbGUgY3g9IjY0MiIgY3k9IjM0OCIgcj0iMiIvPjxjaXJjbGUgY3g9IjE0MjMiIGN5PSIzNTgiIHI9IjQiLz48Y2lyY2xlIGN4PSIxMjE3IiBjeT0iNTA4IiByPSI0Ii8+PGNpcmNsZSBjeD0iMTE4NyIgY3k9IjgxNiIgcj0iNCIvPjxjaXJjbGUgY3g9IjkzNCIgY3k9IjcwIiByPSI0Ii8+PGNpcmNsZSBjeD0iMTkxIiBjeT0iOTY3IiByPSI0Ii8+PGNpcmNsZSBjeD0iNTUyIiBjeT0iNDg1IiByPSI0Ii8+PGNpcmNsZSBjeD0iMTQyNyIgY3k9IjY4MCIgcj0iMiIvPjxjaXJjbGUgY3g9IjEzMyIgY3k9IjYyIiByPSIzIi8+PGNpcmNsZSBjeD0iMTQ5NyIgY3k9IjcxOCIgcj0iNCIvPjxjaXJjbGUgY3g9IjYzNCIgY3k9IjY2MiIgcj0iNCIvPjxjaXJjbGUgY3g9IjExODMiIGN5PSI2OTciIHI9IjMiLz48Y2lyY2xlIGN4PSI5MTIiIGN5PSIyOTEiIHI9IjMiLz48L2c+PC9zdmc+) center/cover no-repeat}
-header{background:none;border-radius:0}h1{font-size:clamp(3rem,11vw,6rem);background:linear-gradient(90deg,#fff,#93c5fd,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
-article,.sk>div,.st div{backdrop-filter:blur(8px);box-shadow:0 0 30px #2563eb26}article:hover{box-shadow:0 0 40px #60a5fa66}
-#demo .w{background:#0a1128d9;border:1px solid var(--line)}
-</style></head><body>
-<nav><b>L Vishwavani</b><div><a href="#demo">Dashboards</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
-<main>
+  <style>
+    :root {
+      --bg: #f7f8fc;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #68738a;
+      --border: #e3e7ef;
+      --accent: #5265e8;
+      --accent2: #8b5cf6;
+      --shadow: 0 12px 35px rgba(25, 35, 70, .07);
+    }
+
+    [data-theme="dark"] {
+      --bg: #101522;
+      --surface: #192235;
+      --text: #edf1fa;
+      --muted: #a4afc4;
+      --border: #303c53;
+      --accent: #91a0ff;
+      --accent2: #b69aff;
+      --shadow: 0 12px 35px rgba(0, 0, 0, .2);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Public Sans", sans-serif;
+      line-height: 1.7;
+      transition: background .2s, color .2s;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .navlinks {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .navlinks a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    button {
+      cursor: pointer;
+      font: inherit;
+    }
+
+    .b {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    .b:hover { border-color: var(--accent); }
+
+    .primary {
+      background: var(--accent);
+      color: white;
+      border: 0;
+    }
+
+    .hero {
+      padding: 95px 0 80px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      font-family: "Bricolage Grotesque", sans-serif;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 70px);
+      margin: 15px 0;
+      letter-spacing: -2px;
+    }
+
+    h2 {
+      font-size: clamp(27px, 4vw, 38px);
+      margin: 0 0 16px;
+    }
+
+    h3 { margin-top: 0; }
+
+    .gradient {
+      background: linear-gradient(100deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .intro {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 610px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 25px;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 28px;
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card .big {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .hero-card p { color: var(--muted); }
+
+    section { padding: 65px 0; }
+
+    .section-intro {
+      color: var(--muted);
+      margin-top: -5px;
+      margin-bottom: 28px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: var(--shadow);
+    }
+
+    .card p { color: var(--muted); }
+
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      align-items: flex-start;
+    }
+
+    .project-top h3 { margin-bottom: 5px; }
+
+    .project-label {
+      font-size: 11px;
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 10%, transparent);
+      padding: 5px 9px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 18px 0;
+    }
+
+    .tag {
+      font-size: 11px;
+      padding: 5px 9px;
+      border-radius: 7px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .stat {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 13px;
+      border-radius: 12px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 23px;
+      color: var(--accent);
+      font-family: "Bricolage Grotesque", sans-serif;
+    }
+
+    .stat span {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .project-details {
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .dashboard { margin-top: 35px; }
+
+    .dashboard-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 18px 0;
+    }
+
+    .tabs button[aria-pressed="true"] {
+      background: var(--accent);
+      color: white;
+      border-color: var(--accent);
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    .metric {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 18px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 25px;
+      color: var(--accent);
+    }
+
+    .metric span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .chart-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      margin: 15px 0;
+    }
+
+    .chart-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 18px;
+      min-width: 0;
+    }
+
+    .chart-card h3 { font-size: 16px; }
+
+    .bars { display: grid; gap: 13px; }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 115px 1fr 25px;
+      gap: 9px;
+      align-items: center;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .bar-track {
+      height: 9px;
+      background: var(--bg);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      border-radius: 20px;
+    }
+
+    .trend {
+      width: 100%;
+      height: 130px;
+    }
+
+    .filters {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 18px 0;
+    }
+
+    input, select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 11px 13px;
+      font: inherit;
+      min-width: 160px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 13px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--accent);
+      cursor: pointer;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .about-list {
+      color: var(--muted);
+      padding-left: 20px;
+    }
+
+    .contact-card {
+      text-align: center;
+      padding: 45px 25px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 22px 0;
+    }
+
+    .contact-links a {
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    footer {
+      padding: 25px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      text-align: center;
+      font-size: 12px;
+    }
+
+    @media (max-width: 720px) {
+      .hero, .grid, .chart-grid, .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero { padding-top: 60px; }
+      .navlinks { gap: 10px; }
+      .navlinks a { font-size: 11px; }
+      .metrics { grid-template-columns: 1fr 1fr; }
+      .bar-row { grid-template-columns: 95px 1fr 20px; }
+    }
+  </style>
+</head>
+
+<body>
 <header>
-<h1>L Vishwavani</h1>
-<p class="m">Aspiring Data Engineer focused on Python, SQL, cloud technologies and modern data platforms. Experienced in data validation, ETL workflows, data modelling and building practical data solutions using technologies such as BigQuery, PostgreSQL, Snowflake and Apache Airflow.</p>
-<a class="b p" href="#projects">View projects</a><a class="b" href="https://github.com/vishwavani-rgb" target="_blank" rel="noopener">GitHub</a><a class="b" href="https://linkedin.com/in/vishwa-vani-4ab199289" target="_blank" rel="noopener">LinkedIn</a><a class="b" href="mailto:vishwavani2355@gmail.com">Email me</a>
-<div class="st"><div><b>3</b>data projects</div><div><b>20+</b>BigQuery tables validated</div><div><b>AZ-900</b>Azure certified</div></div>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">LV.</a>
+      <div class="navlinks">
+        <a href="#projects">Projects</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="b" id="themeBtn" type="button">Light / dark</button>
+      </div>
+    </nav>
+  </div>
 </header>
-<section id="demo"><h2>Project dashboards</h2><p class="m">Interactive demos with sample data.</p><div class="w"><div id="tabs"></div><div class="g" id="kp"></div><div class="g" id="ch"></div><p><input id="q" placeholder="Search records" aria-label="Search records"> <select id="st" aria-label="Status"><option value="">All statuses</option><option>High risk</option><option>Review</option><option>Clear</option></select> <button id="ex">Export CSV</button></p><div class="tb"><table><thead id="th"></thead><tbody id="tr"></tbody></table></div></div></section>
-<section id="projects"><h2>Projects</h2>
-<p class="m">Pick a skill to filter projects.</p><div id="f"></div>
-<div id="list"></div></section>
-<section id="skills"><h2>Technical skills: data engineering</h2><div class="sk"><div><h3>Programming and querying</h3><span>Python</span><span>SQL</span></div><div><h3>Data processing and analytics</h3><span>Pandas</span><span>NumPy</span><span>Data cleaning</span><span>Data validation</span><span>Data transformation</span><span>ETL / ELT pipelines</span></div><div><h3>Data engineering tools</h3><span>Apache Airflow</span><span>Apache Kafka</span><span>Docker</span></div><div><h3>Databases and data warehousing</h3><span>PostgreSQL</span><span>Microsoft SQL Server</span><span>Google BigQuery</span><span>Snowflake</span></div><div><h3>Cloud platforms</h3><span>Google Cloud Platform (GCP)</span><span>Microsoft Azure</span><span>AWS Fundamentals</span></div><div><h3>Data modelling and architecture</h3><span>Relational data modelling</span><span>Star schema</span><span>Data warehousing</span><span>Staging and data mart layers</span><span>Data quality checks</span></div><div><h3>Data analysis and visualisation</h3><span>Looker</span><span>Streamlit</span><span>Plotly</span></div></div><h2 style="margin-top:28px">Training stack: Infosys, Mysore</h2><div class="sk"><div><h3>Programming fundamentals</h3><span>Java</span><span>Object-oriented programming</span><span>Data structures</span><span>DBMS</span></div><div><h3>Back end</h3><span>C#</span><span>ASP.NET Core</span><span>Web API</span><span>Entity Framework Core</span><span>SQL Server</span></div><div><h3>Front end and other</h3><span>Angular</span><span>Responsive pages</span><span>Routing</span><span>Form validation</span><span>GIS</span></div></div></section>
-<section id="experience"><h2>Experience at Infosys Limited</h2>
-<h3>Azure support and incident reduction</h3><p class="m">September 2025 to present</p>
-<ul><li>Troubleshoot backend issues and analyse incidents across EA, AVL, SMB and VSB customer segments.</li><li>Classify incident severity and carry out root-cause analysis to support incident reduction.</li></ul>
-<h3>Data engineer, cloud migration (GCP team)</h3>
-<ul><li>Validated data with SQL in BigQuery across 20+ tables, checking record consistency, accuracy and discrepancies.</li><li>Worked with Looker as part of the migration team.</li></ul>
-<h3>Systems engineer trainee, Global Education Center, Mysore</h3>
-<ul><li>Built a foundation in Java, object-oriented programming, data structures and DBMS.</li><li>Trained in ASP.NET Core, Web API, Entity Framework Core, SQL Server, Angular and GIS.</li><li>Completed the DailyBytes capstone: CRUD, responsive pages, routing and form validation.</li></ul></section>
-<section id="education"><h2>Education and certifications</h2>
-<p><b>B.Tech, Computer Science and Engineering (Data Science)</b><br>Malla Reddy Engineering College, 2021 to 2025, CGPA 7.93</p>
-<ul><li>Microsoft Azure Fundamentals (AZ-900)</li><li>AWS IoT, Infosys certified</li><li>Big Data Computing, Silver Badge</li></ul>
-<p class="m">Learning LangChain, OpenAI SDK, agents and RAG. English (fluent), German (A2).</p></section>
-<section id="contact"><h2>Letâ€™s talk</h2><p><a href="mailto:vishwavani2355@gmail.com">vishwavani2355@gmail.com</a></p><button class="b" id="c">Copy email address</button></section>
+
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Data Engineering Portfolio</div>
+        <h1>Hi, I'm <span class="gradient">Vishwavani.</span></h1>
+        <p class="intro">
+          I build data-driven projects using Python, SQL, data pipelines
+          and analytics tools. I enjoy turning raw data into useful
+          insights and practical solutions.
+        </p>
+        <div class="hero-actions">
+          <a class="b primary" href="#projects">Explore projects</a>
+          <a class="b" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="eyebrow">Currently focused on</div>
+        <div class="big">Data</div>
+        <h3>Engineering & Analytics</h3>
+        <p>Python · SQL · PostgreSQL · Kafka · Airflow · Snowflake</p>
+      </div>
+    </div>
+
+    <section id="projects">
+      <div class="eyebrow">Selected work</div>
+      <h2>Projects I've built</h2>
+      <p class="section-intro">
+        Practical projects exploring data engineering, analytics and
+        intelligent monitoring.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <div class="project-top">
+            <div>
+              <h3>InvoiceGuard</h3>
+              <span class="project-label">FinTech · Data Quality</span>
+            </div>
+          </div>
+          <p>
+            Detects duplicate and suspicious invoice patterns and scores
+            risk so finance teams can prioritise manual review.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Kafka</span>
+            <span class="tag">Airflow</span>
+            <span class="tag">Snowflake</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Streamlit</span>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>540</strong><span>Sample invoices</span></div>
+            <div class="stat"><strong>29</strong><span>Flagged</span></div>
+            <div class="stat"><strong>30</strong><span>Vendors</span></div>
+          </div>
+          <ul class="project-details">
+            <li>Duplicate detection with invoice-number normalisation.</li>
+            <li>Purchase-order and bank-change checks.</li>
+            <li>PostgreSQL model and Snowflake data layers.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="project-top">
+            <div>
+              <h3>HandoverWatch</h3>
+              <span class="project-label">Logistics · Monitoring</span>
+            </div>
+          </div>
+          <p>
+            A logistics data engineering platform that processes delivery
+            events, detects anomalies and identifies suspicious deliveries.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Kafka</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Airflow</span>
+            <span class="tag">dbt</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>1,000</strong><span>Sample deliveries</span></div>
+            <div class="stat"><strong>49</strong><span>ML anomalies</span></div>
+            <div class="stat"><strong>11</strong><span>High risk</span></div>
+          </div>
+          <ul class="project-details">
+            <li>Kafka-based delivery event ingestion.</li>
+            <li>PostgreSQL ingestion and safe database upserts.</li>
+            <li>Isolation Forest anomaly detection.</li>
+            <li>Airflow workflow and dbt modelling.</li>
+            <li>FastAPI backend and React dashboard.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="project-top">
+            <div>
+              <h3>DrainWatch</h3>
+              <span class="project-label">Smart City · Analytics</span>
+            </div>
+          </div>
+          <p>
+            Combines drain locations, rainfall and maintenance records
+            into risk scores to help prioritise inspections.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">GeoPandas</span>
+            <span class="tag">PostGIS</span>
+            <span class="tag">Folium</span>
+            <span class="tag">Streamlit</span>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>120</strong><span>Drains</span></div>
+            <div class="stat"><strong>14</strong><span>High risk</span></div>
+            <div class="stat"><strong>82</strong><span>Top score</span></div>
+          </div>
+          <ul class="project-details">
+            <li>Location-based risk scoring.</li>
+            <li>Interactive map of locations and risk levels.</li>
+            <li>Prioritised inspection list.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="dashboard">
+      <div class="eyebrow">Interactive data explorer</div>
+      <h2>Project dashboard</h2>
+      <p class="section-intro">
+        Explore illustrative project records, metrics and sample trends.
+      </p>
+
+      <div class="card dashboard">
+        <div class="dashboard-head">
+          <h3 id="dashboardTitle">InvoiceGuard analytics</h3>
+          <button class="b" id="exportBtn" type="button">Export CSV</button>
+        </div>
+
+        <div class="tabs" id="tabs">
+          <button class="b" data-project="InvoiceGuard" aria-pressed="true">InvoiceGuard</button>
+          <button class="b" data-project="HandoverWatch" aria-pressed="false">HandoverWatch</button>
+          <button class="b" data-project="DrainWatch" aria-pressed="false">DrainWatch</button>
+        </div>
+
+        <div class="metrics" id="metrics"></div>
+
+        <div class="chart-grid">
+          <div class="chart-card">
+            <h3>Weekly trend</h3>
+            <svg id="trendChart" class="trend" viewBox="0 0 300 130" role="img" aria-label="Weekly trend chart"></svg>
+          </div>
+          <div class="chart-card">
+            <h3>Category breakdown</h3>
+            <div class="bars" id="categoryChart"></div>
+          </div>
+        </div>
+
+        <h3>Sample records</h3>
+        <div class="filters">
+          <input id="searchInput" type="search" placeholder="Search records...">
+          <select id="statusFilter">
+            <option value="">All statuses</option>
+            <option value="High risk">High risk</option>
+            <option value="Review">Review</option>
+            <option value="Clear">Clear</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead id="tableHead"></thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+        <p class="section-intro" style="margin:14px 0 0;font-size:11px">
+          These are sample records for portfolio demonstration, not live business data.
+        </p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="eyebrow">A little about me</div>
+      <h2>Background & skills</h2>
+
+      <div class="about-grid">
+        <div class="card">
+          <h3>Education</h3>
+          <p><strong>B.Tech - Computer Science and Engineering</strong></p>
+          <p>Data Science specialization</p>
+          <p>Malla Reddy Engineering College</p>
+          <p>2021 - 2025 · CGPA 7.93</p>
+        </div>
+
+        <div class="card">
+          <h3>Professional experience</h3>
+          <p><strong>Systems Engineer</strong></p>
+          <p>Infosys</p>
+          <p>Joined September 2025</p>
+          <p class="section-intro">
+            Training at the Global Education Center, Mysore.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Technical skills</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Kafka</span>
+            <span class="tag">Airflow</span>
+            <span class="tag">Snowflake</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Git</span>
+            <span class="tag">C#</span>
+            <span class="tag">Java</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Certifications & learning</h3>
+          <ul class="about-list">
+            <li>Microsoft Azure Fundamentals (AZ-900)</li>
+            <li>AWS IoT - Infosys certified</li>
+            <li>Big Data Computing - Silver Badge</li>
+            <li>Currently learning LangChain, OpenAI SDK, agents and RAG.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-card">
+        <div class="eyebrow">Get in touch</div>
+        <h2>Let's connect</h2>
+        <p class="section-intro">
+          Interested in data engineering, analytics or collaboration?
+          Feel free to reach out.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:vishwavani2355@gmail.com">Email</a>
+          <a href="https://github.com/vishwavani-rgb" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="www.linkedin.com/in/vishwa-vani-4ab199289" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+
+        <button class="b primary" id="copyBtn" type="button">Copy email address</button>
+        <p id="copyMessage" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
 </main>
-<footer>L Vishwavani, Hyderabad</footer>
+
+<footer>
+  <div class="wrap">L Vishwavani · Hyderabad, India · Data Engineering Portfolio</div>
+</footer>
+
 <script>
-const P=[
-{n:'InvoiceGuard',s:'Invoice risk detection, FinTech',d:'Finds duplicate and suspicious invoice patterns and scores risk so finance teams review the riskiest first.',t:'Python,SQL,Pandas,NumPy,Scikit-learn,PostgreSQL,Kafka,Airflow,Snowflake,Docker,Streamlit,Plotly',
-k:[['540','synthetic invoices'],['29','flagged'],['30','vendors']],h:'Flags by type (sample split)',r:[['Duplicates',12],['PO mismatch',8],['Bank change',4],['Unusual amount',5]],
-f:['RapidFuzz duplicate detection with invoice-number normalisation','PO mismatch, bank account change and Isolation Forest anomaly checks','PostgreSQL model; Snowflake layers orchestrated by Airflow'],o:'An earlier version flagged 29 of 540 synthetic invoices.'},
-{n:'HandoverWatch',s:'Delivery Truth Engine - Logistics Monitoring',d:'A logistics data engineering platform that processes delivery events, detects anomalies using Isolation Forest, and identifies suspicious deliveries.',t:'Python,SQL,Pandas,NumPy,Kafka,PostgreSQL,Scikit-learn,Airflow,dbt,FastAPI,React,TypeScript',
-k:[['1,000','deliveries'],['49','ML anomalies'],['11','high risk']],h:'Sample event breakdown',r:[['Out for delivery',21],['Handover',17],['Hub scan',8]],
-f:['Kafka-based delivery event ingestion and consumer processing','Kafka-to-PostgreSQL ingestion with safe database upserts','Isolation Forest anomaly detection for suspicious deliveries','Airflow workflow for delivery processing and reporting','dbt model for suspicious delivery records','FastAPI backend with React and TypeScript dashboard']},
-{n:'DrainWatch',s:'Drainage maintenance priority, smart city',d:'Combines drain locations, rainfall and maintenance records into a risk score.',t:'Python,SQL,Pandas,GeoPandas,PostgreSQL,PostGIS,Folium,Scikit-learn,Streamlit',
-k:[['120','drains'],['14','high risk'],['82','top score']],h:'Inspection priority (risk score)',r:[['Drain D-07',82],['Drain D-31',74],['Drain D-12',63],['Drain D-55',41]],
-f:['Risk scoring per location','Interactive map of locations and risk levels','Prioritised inspection list']}];
-const $=i=>document.getElementById(i);
-$('list').innerHTML=P.map(p=>{const m=Math.max(...p.r.map(x=>x[1]));return `<article data-t="${p.t}"><h3>${p.n}</h3><p class="m">${p.s}</p><p>${p.d}</p>
-<details><summary>Read the case study</summary><ul>${p.f.map(f=>`<li>${f}</li>`).join('')}</ul>${p.o?`<p>${p.o}</p>`:''}</details><p class="tags">${p.t.replaceAll(',', ', ')}</p></article>`}).join('');
-['All','Python','SQL','PostgreSQL','Scikit-learn','Kafka','PostGIS','Streamlit'].forEach((s,i)=>{const b=document.createElement('button');b.className='b';b.textContent=s;b.setAttribute('aria-pressed',!i);
-b.onclick=()=>{[...$('f').children].forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('article').forEach(a=>a.classList.toggle('off',s!=='All'&&!a.dataset.t.split(',').includes(s)))};$('f').append(b)});
-$('c').onclick=async e=>{try{await navigator.clipboard.writeText('vishwavani2355@gmail.com');e.target.textContent='Email copied'}catch(x){e.target.textContent='Select the address above to copy'}};
-</script><script>
-const D={InvoiceGuard:{k:[['Invoices',540],['Flagged',29],['Vendors',30]],l:[2,3,5,4,6,4,5],s:[['Duplicates',12],['PO mismatch',8],['Unusual amount',5],['Bank change',4]],h:['Invoice','Vendor','Amount','Status','Risk'],r:[['INV-1042','Vendor A',12450,'High risk',92],['INV-1043','Vendor B',3215,'Clear',12],['INV-1044','Vendor C',1842,'Review',61],['INV-1045','Vendor D',18975,'High risk',87],['INV-1046','Vendor E',673,'Clear',8]]},
-HandoverWatch:{k:[['Deliveries',1000],['ML anomalies',49],['High risk',11]],l:[9,7,8,6,7,5,4],s:[['Out for delivery',21],['Handover',17],['Hub scan',8]],h:['Parcel','Hub','Events','Status','Risk'],r:[['PKG-201','North',5,'High risk',90],['PKG-202','East',7,'Clear',10],['PKG-203','West',4,'Review',58],['PKG-204','South',6,'Clear',15]]},
-DrainWatch:{k:[['Drains',120],['High risk',14],['Top score',82]],l:[30,42,55,71,64,48,39],s:[['High',14],['Medium',37],['Low',69]],h:['Drain','Zone','Rain (mm)','Status','Risk'],r:[['D-07','Zone 1',64,'High risk',82],['D-31','Zone 3',58,'High risk',74],['D-12','Zone 2',41,'Review',63],['D-55','Zone 4',22,'Clear',41]]}};
-const C=['#3b82f6','#8b5cf6','#10b981','#f59e0b'],G=i=>document.getElementById(i);let n='InvoiceGuard',o=4,d=-1;
-const rows=()=>D[n].r.filter(r=>r.join(' ').toLowerCase().includes(G('q').value.toLowerCase())&&(!G('st').value||r[3]==G('st').value)).sort((a,b)=>(a[o]>b[o]?1:a[o]<b[o]?-1:0)*d);
-function table(){G('tr').innerHTML=rows().map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')||'<tr><td colspan="5">No matching records. Clear the search or status.</td></tr>'}
-function draw(){const p=D[n],m=Math.max(...p.l),t=p.s.reduce((a,x)=>a+x[1],0);let a=0;
-G('kp').innerHTML=p.k.map(k=>'<div class="c">'+k[0]+'<b class="n">'+k[1].toLocaleString()+'</b></div>').join('');
-G('ch').innerHTML='<div class="c">Weekly trend<svg viewBox="0 0 300 130" width="100%" role="img" aria-label="Trend: '+p.l.join(', ')+'"><polyline fill="none" stroke="#3b82f6" stroke-width="3" points="'+p.l.map((v,i)=>(10+i*46)+','+(120-v/m*105)).join(' ')+'"/>'+p.l.map((v,i)=>'<circle cx="'+(10+i*46)+'" cy="'+(120-v/m*105)+'" r="4" fill="#93c5fd"><title>Week '+(i+1)+': '+v+'</title></circle>').join('')+'</svg></div><div class="c">Breakdown<div class="ring" style="background:conic-gradient('+p.s.map((x,i)=>C[i]+' '+a/t*100+'% '+(a+=x[1])/t*100+'%').join()+')"><span>'+t+'</span></div></div><div class="c">Categories'+p.s.map((x,i)=>'<div class="r"><span>'+x[0]+'</span><div><i style="width:'+x[1]/t*100+'%;background:'+C[i]+'"></i></div><span>'+x[1]+'</span></div>').join('')+'</div>';
-G('th').innerHTML='<tr>'+p.h.map((h,i)=>'<th tabindex="0" data-i="'+i+'">'+h+' â†•</th>').join('')+'</tr>';table()}
-Object.keys(D).forEach((k,i)=>{const b=document.createElement('button');b.textContent=k;b.setAttribute('aria-pressed',!i);b.onclick=()=>{n=k;[...G('tabs').children].forEach(x=>x.setAttribute('aria-pressed',x==b));draw()};G('tabs').append(b,' ')});
-G('q').oninput=G('st').onchange=table;
-G('th').onclick=G('th').onkeydown=e=>{if(e.type=='keydown'&&e.key!='Enter')return;const i=e.target.dataset.i;if(i!=null){d=o==i?-d:1;o=+i;table()}};
-G('ex').onclick=()=>{const a=document.createElement('a');a.href='data:text/csv;charset=utf-8,'+encodeURIComponent([D[n].h,...rows()].map(r=>r.join(',')).join('\n'));a.download=n+'-sample.csv';a.click()};
-const tg=document.createElement('button');tg.className='b';tg.textContent='Light / dark';tg.onclick=()=>{const e=document.documentElement,k=e.dataset.theme?e.dataset.theme=='dark':matchMedia('(prefers-color-scheme: dark)').matches;e.dataset.theme=k?'light':'dark'};
-draw();
-</script></body></html>
+const projects = {
+  InvoiceGuard: {
+    title: "InvoiceGuard analytics",
+    metrics: [["540","Invoices"],["29","Flagged"],["30","Vendors"]],
+    trend: [2,3,5,4,6,4,5],
+    categories: [["Duplicates",12],["PO mismatch",8],["Unusual amount",5],["Bank change",4]],
+    headers: ["Invoice","Vendor","Amount","Status","Risk"],
+    records: [
+      ["INV-1042","Vendor A",12450,"High risk",92],
+      ["INV-1043","Vendor B",3215,"Clear",12],
+      ["INV-1044","Vendor C",1842,"Review",61],
+      ["INV-1045","Vendor D",18975,"High risk",87],
+      ["INV-1046","Vendor E",673,"Clear",8]
+    ]
+  },
 
+  HandoverWatch: {
+    title: "HandoverWatch analytics",
+    metrics: [["1,000","Deliveries"],["49","ML anomalies"],["11","High risk"]],
+    trend: [9,7,8,6,7,5,4],
+    categories: [["Out for delivery",21],["Handover",17],["Hub scan",8]],
+    headers: ["Parcel","Hub","Events","Status","Risk"],
+    records: [
+      ["PKG-201","North",5,"High risk",90],
+      ["PKG-202","East",7,"Clear",10],
+      ["PKG-203","West",4,"Review",58],
+      ["PKG-204","South",6,"Clear",15]
+    ]
+  },
 
+  DrainWatch: {
+    title: "DrainWatch analytics",
+    metrics: [["120","Drains"],["14","High risk"],["82","Top score"]],
+    trend: [30,42,55,71,64,48,39],
+    categories: [["High",14],["Medium",37],["Low",69]],
+    headers: ["Drain","Zone","Rain (mm)","Status","Risk"],
+    records: [
+      ["D-07","Zone 1",64,"High risk",82],
+      ["D-31","Zone 3",58,"High risk",74],
+      ["D-12","Zone 2",41,"Review",63],
+      ["D-55","Zone 4",22,"Clear",41]
+    ]
+  }
+};
+
+let currentProject = "InvoiceGuard";
+let sortColumn = 4;
+let sortDirection = -1;
+
+const $ = id => document.getElementById(id);
+
+function getFilteredRecords() {
+  const query = $("searchInput").value.toLowerCase();
+  const status = $("statusFilter").value;
+
+  return projects[currentProject].records
+    .filter(row =>
+      row.join(" ").toLowerCase().includes(query) &&
+      (!status || row[3] === status)
+    )
+    .sort((a,b) => {
+      const x = a[sortColumn];
+      const y = b[sortColumn];
+
+      if (typeof x === "number" && typeof y === "number") {
+        return (x - y) * sortDirection;
+      }
+
+      return String(x).localeCompare(String(y)) * sortDirection;
+    });
+}
+
+function renderTable() {
+  const project = projects[currentProject];
+
+  $("tableHead").innerHTML =
+    "<tr>" + project.headers.map((heading,index) =>
+      `<th tabindex="0" data-column="${index}">${heading} ↕</th>`
+    ).join("") + "</tr>";
+
+  const records = getFilteredRecords();
+
+  $("tableBody").innerHTML = records.length
+    ? records.map(row =>
+        "<tr>" + row.map(value => `<td>${value}</td>`).join("") + "</tr>"
+      ).join("")
+    : '<tr><td colspan="5">No matching records found.</td></tr>';
+}
+
+function renderMetrics() {
+  const project = projects[currentProject];
+
+  $("metrics").innerHTML = project.metrics.map(metric =>
+    `<div class="metric"><strong>${metric[0]}</strong><span>${metric[1]}</span></div>`
+  ).join("");
+}
+
+function renderCharts() {
+  const project = projects[currentProject];
+  const values = project.trend;
+  const max = Math.max(...values);
+
+  const points = values.map((value,index) => {
+    const x = 10 + index * 46;
+    const y = 118 - (value / max) * 100;
+    return `${x},${y}`;
+  }).join(" ");
+
+  $("trendChart").innerHTML =
+    `<polyline fill="none" stroke="#6477ed" stroke-width="3" points="${points}"/>` +
+    values.map((value,index) => {
+      const x = 10 + index * 46;
+      const y = 118 - (value / max) * 100;
+      return `<circle cx="${x}" cy="${y}" r="4" fill="#9b8af8"><title>Week ${index+1}: ${value}</title></circle>`;
+    }).join("");
+
+  const total = project.categories.reduce((sum,item) => sum + item[1],0);
+
+  $("categoryChart").innerHTML = project.categories.map(item => {
+    const percentage = (item[1] / total) * 100;
+    return `
+      <div class="bar-row">
+        <span>${item[0]}</span>
+        <div class="bar-track">
+          <div class="bar-fill" style="width:${percentage}%"></div>
+        </div>
+        <strong>${item[1]}</strong>
+      </div>`;
+  }).join("");
+}
+
+function renderDashboard() {
+  $("dashboardTitle").textContent = projects[currentProject].title;
+
+  document.querySelectorAll("#tabs button").forEach(button => {
+    button.setAttribute(
+      "aria-pressed",
+      button.dataset.project === currentProject ? "true" : "false"
+    );
+  });
+
+  renderMetrics();
+  renderCharts();
+  renderTable();
+}
+
+$("tabs").addEventListener("click", event => {
+  const button = event.target.closest("button[data-project]");
+  if (!button) return;
+
+  currentProject = button.dataset.project;
+  sortColumn = 4;
+  sortDirection = -1;
+  $("searchInput").value = "";
+  $("statusFilter").value = "";
+  renderDashboard();
+});
+
+$("searchInput").addEventListener("input", renderTable);
+$("statusFilter").addEventListener("change", renderTable);
+
+$("tableHead").addEventListener("click", event => {
+  const heading = event.target.closest("th[data-column]");
+  if (!heading) return;
+
+  const column = Number(heading.dataset.column);
+
+  if (sortColumn === column) {
+    sortDirection *= -1;
+  } else {
+    sortColumn = column;
+    sortDirection = 1;
+  }
+
+  renderTable();
+});
+
+$("tableHead").addEventListener("keydown", event => {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    event.target.click();
+  }
+});
+
+$("exportBtn").addEventListener("click", () => {
+  const project = projects[currentProject];
+  const rows = [project.headers, ...getFilteredRecords()];
+
+  const csv = rows.map(row =>
+    row.map(value =>
+      '"' + String(value).replace(/"/g, '""') + '"'
+    ).join(",")
+  ).join("\n");
+
+  const blob = new Blob([csv], {type:"text/csv;charset=utf-8"});
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+
+  link.href = url;
+  link.download = currentProject + "-sample.csv";
+  link.click();
+
+  URL.revokeObjectURL(url);
+});
+
+$("themeBtn").addEventListener("click", () => {
+  const root = document.documentElement;
+  const isDark = root.dataset.theme === "dark";
+  root.dataset.theme = isDark ? "light" : "dark";
+});
+
+$("copyBtn").addEventListener("click", async () => {
+  const email = "vishwavani2355@gmail.com";
+
+  try {
+    await navigator.clipboard.writeText(email);
+    $("copyMessage").textContent = "Email address copied!";
+  } catch (error) {
+    $("copyMessage").textContent = "Please copy the email address: " + email;
+  }
+});
+
+renderDashboard();
+</script>
+</body>
+</html>
